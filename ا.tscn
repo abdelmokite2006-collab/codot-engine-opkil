@@ -1,0 +1,307 @@
+[gd_scene load_steps=11 format=3 uid="uid://bm75pof3tvb86"]
+
+[ext_resource type="Script" uid="uid://br50r1iuns5hj" path="res://character_body_2d.gd" id="1_nwgrp"]
+[ext_resource type="PackedScene" uid="uid://5fd6gqrsrbud" path="res://h.tscn" id="1_xrff2"]
+[ext_resource type="Texture2D" uid="uid://clb7vgd7ls1b2" path="res://gh.png" id="3_xrff2"]
+[ext_resource type="PackedScene" uid="uid://elx17wv7harq" path="res://hi.tscn" id="4_uht85"]
+[ext_resource type="PackedScene" uid="uid://c8mlohp2mjm4o" path="res://g.tscn" id="5_oeobb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uht85"]
+atlas = ExtResource("3_xrff2")
+region = Rect2(0, 0, 133, 135)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oeobb"]
+atlas = ExtResource("3_xrff2")
+region = Rect2(133, 0, 133, 135)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxg7o"]
+atlas = ExtResource("3_xrff2")
+region = Rect2(266, 0, 133, 135)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_73i31"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uht85")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oeobb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxg7o")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vfaaf"]
+size = Vector2(32, 46.75)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -2500.0
+offset_top = -1162.0
+offset_right = 3213.0
+offset_bottom = 333.0
+color = Color(0, 0.7058824, 1, 1)
+
+[node name="Node2D" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(2711, 1360.0001)
+scale = Vector2(80.94, 1.857997)
+
+[node name="Node2D38" parent="ColorRect" instance=ExtResource("5_oeobb")]
+position = Vector2(5745, 18)
+
+[node name="player" type="CharacterBody2D" parent="ColorRect"]
+position = Vector2(751, 1176)
+script = ExtResource("1_nwgrp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="ColorRect/player"]
+position = Vector2(-10.000066, 106.59134)
+scale = Vector2(0.25564018, 0.36431617)
+sprite_frames = SubResource("SpriteFrames_73i31")
+autoplay = "default"
+frame_progress = 0.09621558
+
+[node name="Camera2D" type="Camera2D" parent="ColorRect/player/AnimatedSprite2D"]
+position = Vector2(83.41333, -213.26581)
+zoom = Vector2(1.4, 1.4)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ColorRect/player"]
+position = Vector2(-11, 106.375)
+shape = SubResource("RectangleShape2D_vfaaf")
+
+[node name="Node2D2" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(399, 524.0002)
+scale = Vector2(1, 20.119997)
+
+[node name="Node2D3" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1617.0001, 847.00006)
+scale = Vector2(1, 11.799998)
+
+[node name="Node2D4" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1438, 1277)
+
+[node name="Node2D5" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1560, 1180)
+
+[node name="Node2D6" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1422, 1073)
+
+[node name="Node2D7" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1561, 951)
+
+[node name="Node2D8" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1435, 841)
+
+[node name="Node2D9" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1554, 683)
+
+[node name="Node2D10" parent="ColorRect" instance=ExtResource("1_xrff2")]
+position = Vector2(1444, 552)
+
+[node name="Node2D11" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(967, 1267)
+
+[node name="Node2D12" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1438, 1224)
+
+[node name="Node2D13" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1560, 1117)
+
+[node name="Node2D14" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1428, 1013)
+
+[node name="Node2D15" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1209, 1271)
+
+[node name="Node2D16" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1541, 894)
+
+[node name="Node2D17" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1438, 794)
+
+[node name="Node2D18" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1554, 631)
+
+[node name="Node2D19" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1450, 492)
+
+[node name="Node2D20" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(1927, 1277)
+
+[node name="Node2D21" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(2416, 1283)
+
+[node name="Node2D22" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(2673, 1280)
+
+[node name="Node2D23" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(2958, 1217)
+
+[node name="Node2D24" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(3112, 1060)
+
+[node name="Node2D25" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(2971, 910)
+
+[node name="Node2D26" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(3112, 778)
+
+[node name="Node2D27" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(2977, 665)
+
+[node name="Node2D28" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(3112, 552)
+
+[node name="Node2D29" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(3503, 464)
+
+[node name="Node2D30" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(3905, 458)
+
+[node name="Node2D31" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(4285, 461)
+
+[node name="Node2D32" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(4677, 464)
+
+[node name="Node2D33" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(5126, 665)
+
+[node name="Node2D34" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(5003, 803)
+
+[node name="Node2D35" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(4865, 966)
+
+[node name="Node2D36" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(4780, 1098)
+
+[node name="Node2D37" parent="ColorRect" instance=ExtResource("4_uht85")]
+position = Vector2(4592, 1221)
+
+[node name="Node2D" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(686, -328.00006)
+scale = Vector2(1, 12.279999)
+
+[node name="Node2D2" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(454, 115)
+
+[node name="Node2D3" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(598, -42)
+
+[node name="Node2D4" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(451, -187)
+
+[node name="Node2D5" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(598, -315)
+
+[node name="Node2D6" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(460, -431)
+
+[node name="Node2D7" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(598, -544)
+
+[node name="Node2D8" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(1499, -635)
+scale = Vector2(26.620092, 1.1031647)
+
+[node name="Node2D9" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2605, -441)
+
+[node name="Node2D10" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2489, -287)
+
+[node name="Node2D11" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2357, -127)
+
+[node name="Node2D12" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2225, 8)
+
+[node name="Node2D13" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2103, 118)
+
+[node name="Node2D14" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2505, -563)
+
+[node name="Node2D15" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(2522, -608)
+
+[node name="Node2D17" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(2591, 128)
+
+[node name="Node2D18" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3224, -404)
+scale = Vector2(1.5010169, 15.08216)
+
+[node name="Node2D19" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2999, 107)
+
+[node name="Node2D20" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3144, -18)
+
+[node name="Node2D21" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3000, -156)
+
+[node name="Node2D22" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3166, -285)
+
+[node name="Node2D23" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2999, -379)
+
+[node name="Node2D24" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3147, -476)
+
+[node name="Node2D25" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(2959, -548)
+
+[node name="Node2D26" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3153, -662)
+
+[node name="Node2D27" parent="." instance=ExtResource("1_xrff2")]
+position = Vector2(3009, -724)
+
+[node name="Node2D28" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3009, 38)
+
+[node name="Node2D29" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3150, -62)
+
+[node name="Node2D30" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3006, -206)
+
+[node name="Node2D31" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3156, -341)
+
+[node name="Node2D32" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(2993, -417)
+
+[node name="Node2D33" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3153, -542)
+
+[node name="Node2D34" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(2962, -605)
+
+[node name="Node2D35" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3131, -706)
+
+[node name="Node2D36" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3012, -778)
+
+[node name="Node2D37" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(3605, 102)
+
+[node name="Node2D38" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(4016, 85)
+
+[node name="Node2D39" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(4443, 92)
+
+[node name="Node2D40" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(4948, 89)
+
+[node name="Node2D41" parent="." instance=ExtResource("4_uht85")]
+position = Vector2(5676, 92)
